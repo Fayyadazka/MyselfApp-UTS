@@ -1,3 +1,8 @@
+// Tanggal pengerjaan: 25 Mei 2026
+// NIM: 10121054
+// Nama: Fayyad Azka Muhammad
+// Kelas: IF 12 K
+
 package com.fayyadazka.myselfapp
 
 import android.app.Dialog
