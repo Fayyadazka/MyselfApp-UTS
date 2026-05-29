@@ -1,0 +1,14 @@
+package com.fayyadazka.myselfapp.data
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.Query
+
+@Dao
+interface DailyActivityDao {
+    @Insert
+    fun insertAll(activities: List<DailyActivity>)
+
+    @Query("SELECT * FROM daily_activity_table")
+    fun getAllActivities(): List<DailyActivity>
+}
